@@ -1,0 +1,1 @@
+CNSD core hours are Mon-Fri 8am - 6pm
