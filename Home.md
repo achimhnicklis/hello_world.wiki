@@ -8,7 +8,7 @@ network
 
 computing resources
 
-policy   no work on holidays
+[[policypolicy|no work on holidays]]   no work on holidays
 
 policy   no dualboot
 
