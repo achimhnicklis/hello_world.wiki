@@ -1,4 +1,4 @@
-[[back|hello_world]]
+[[back|home]]
 policy changes
 
 7/24 dualboot no more
